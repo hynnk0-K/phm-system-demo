@@ -1,0 +1,224 @@
+@use 'sass:map';
+
+$font-family-base: 'Pretendard';
+
+$typography: (
+  'body-lg-b': (
+    font-family: $font-family-base,
+    font-size: 16px,
+    font-weight: 700,
+    line-height: 1,
+  ),
+  'body-lg-sb': (
+    font-family: $font-family-base,
+    font-size: 16px,
+    font-weight: 600,
+    line-height: 1,
+  ),
+  'body-lg-m': (
+    font-family: $font-family-base,
+    font-size: 16px,
+    font-weight: 500,
+    line-height: 1,
+  ),
+  'body-lg-r': (
+    font-family: $font-family-base,
+    font-size: 16px,
+    font-weight: 400,
+    line-height: 1,
+  ),
+  'body-md-b': (
+    font-family: $font-family-base,
+    font-size: 13px,
+    font-weight: 700,
+    line-height: 1,
+  ),
+  'body-md-sb': (
+    font-family: $font-family-base,
+    font-size: 13px,
+    font-weight: 600,
+    line-height: 1,
+  ),
+  'body-md-m': (
+    font-family: $font-family-base,
+    font-size: 13px,
+    font-weight: 500,
+    line-height: 1,
+  ),
+  'body-md-r': (
+    font-family: $font-family-base,
+    font-size: 13px,
+    font-weight: 400,
+    line-height: 1,
+  ),
+  'body-sm-b': (
+    font-family: $font-family-base,
+    font-size: 12px,
+    font-weight: 700,
+    line-height: 1,
+  ),
+  'body-sm-sb': (
+    font-family: $font-family-base,
+    font-size: 11px,
+    font-weight: 600,
+    line-height: 1,
+  ),
+  'body-sm-m': (
+    font-family: $font-family-base,
+    font-size: 12px,
+    font-weight: 500,
+    line-height: 1,
+  ),
+  'body-sm-r': (
+    font-family: $font-family-base,
+    font-size: 12px,
+    font-weight: 400,
+    line-height: 1,
+  ),
+  'body-xs-b': (
+    font-family: $font-family-base,
+    font-size: 11px,
+    font-weight: 700,
+    line-height: 1,
+  ),
+  'body-xs-m': (
+    font-family: $font-family-base,
+    font-size: 11px,
+    font-weight: 500,
+    line-height: 1,
+  ),
+  'body-xs-r': (
+    font-family: $font-family-base,
+    font-size: 11px,
+    font-weight: 400,
+    line-height: 1,
+  ),
+  'title-lg': (
+    font-family: $font-family-base,
+    font-size: 22px,
+    font-weight: 700,
+    line-height: 1.5,
+  ),
+  'title-md': (
+    font-family: $font-family-base,
+    font-size: 18px,
+    font-weight: 700,
+    line-height: 1.5,
+  ),
+  'title-sm': (
+    font-family: $font-family-base,
+    font-size: 14px,
+    font-weight: 700,
+    line-height: 1,
+  ),
+  'headline-lg': (
+    font-family: $font-family-base,
+    font-size: 32px,
+    font-weight: 400,
+    line-height: 1.5,
+  ),
+  'headline-md': (
+    font-family: $font-family-base,
+    font-size: 28px,
+    font-weight: 400,
+    line-height: 1.5,
+  ),
+  'headline-sm': (
+    font-family: $font-family-base,
+    font-size: 24px,
+    font-weight: 400,
+    line-height: 1.5,
+  ),
+  'display-lg': (
+    font-family: $font-family-base,
+    font-size: 57px,
+    font-weight: 400,
+    line-height: 1.5,
+  ),
+  'display-md': (
+    font-family: $font-family-base,
+    font-size: 45px,
+    font-weight: 400,
+    line-height: 1.5,
+  ),
+  'display-sm': (
+    font-family: $font-family-base,
+    font-size: 36px,
+    font-weight: 400,
+    line-height: 1.5,
+  ),
+  'label-lg-b': (
+    font-family: $font-family-base,
+    font-size: 14px,
+    font-weight: 700,
+    line-height: 1,
+  ),
+  'label-lg-sb': (
+    font-family: $font-family-base,
+    font-size: 14px,
+    font-weight: 600,
+    line-height: 1,
+  ),
+  'label-lg-m': (
+    font-family: $font-family-base,
+    font-size: 14px,
+    font-weight: 500,
+    line-height: 1,
+  ),
+  'label-lg-r': (
+    font-family: $font-family-base,
+    font-size: 14px,
+    font-weight: 400,
+    line-height: 1,
+  ),
+  'label-md-b': (
+    font-family: $font-family-base,
+    font-size: 12px,
+    font-weight: 700,
+    line-height: 1,
+  ),
+  'label-md-sb': (
+    font-family: $font-family-base,
+    font-size: 12px,
+    font-weight: 600,
+    line-height: 1,
+  ),
+  'label-md-m': (
+    font-family: $font-family-base,
+    font-size: 12px,
+    font-weight: 500,
+    line-height: 1,
+  ),
+  'label-md-r': (
+    font-family: $font-family-base,
+    font-size: 12px,
+    font-weight: 400,
+    line-height: 1,
+  ),
+  'label-sm-b': (
+    font-family: $font-family-base,
+    font-size: 11px,
+    font-weight: 700,
+    line-height: 1,
+  ),
+  'label-sm-r': (
+    font-family: $font-family-base,
+    font-size: 11px,
+    font-weight: 400,
+    line-height: 1,
+  ),
+);
+
+@mixin typography($token-name) {
+  $token: map.get($typography, $token-name);
+
+  @if $token ==null {
+    @error "Unknown typography token: #{$token-name}";
+  }
+
+  font-family: map.get($token, font-family);
+  font-size: map.get($token, font-size);
+  font-weight: map.get($token, font-weight);
+  line-height: map.get($token, line-height);
+  letter-spacing: map.get($token, letter-spacing);
+}

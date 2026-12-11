@@ -1,0 +1,30 @@
+[
+  {
+    "id": 0,
+    "label": "ROLL PRESS",
+    "online": true,
+    "children": [
+      { "id": 7, "label": "01_GBX IN_VEL", "online": true, "children": [] },
+      { "id": 8, "label": "01_GBX IN_ACC", "online": true, "children": [] },
+      { "id": 9, "label": "01_GBX IN_ENV3", "online": true, "children": [] },
+      { "id": 10, "label": "02_GBX OUT BOT_VEL", "online": true, "children": [] },
+      { "id": 11, "label": "02_GBX OUT BOT_ACC", "online": true, "children": [] },
+      { "id": 12, "label": "02_GBX OUT BOT_ENV3", "online": true, "children": [] },
+      { "id": 13, "label": "03_GBX OUT TOP_VEL", "online": true, "children": [] },
+      { "id": 14, "label": "03_GBX OUT TOP_ACC", "online": true, "children": [] },
+      { "id": 15, "label": "03_GBX OUT TOP_ENV3", "online": true, "children": [] },
+      { "id": 16, "label": "04_ROLL BOT DE_VEL", "online": true, "children": [] },
+      { "id": 17, "label": "04_ROLL BOT DE_ACC", "online": true, "children": [] },
+      { "id": 18, "label": "04_ROLL BOT DE_ENV3", "online": true, "children": [] },
+      { "id": 19, "label": "05_ROLL BOT NDE_VEL", "online": true, "children": [] },
+      { "id": 20, "label": "05_ROLL BOT NDE_ACC", "online": true, "children": [] },
+      { "id": 21, "label": "05_ROLL BOT NDE_ENV3", "online": true, "children": [] },
+      { "id": 22, "label": "06_ROLL TOP DE_VEL", "online": true, "children": [] },
+      { "id": 23, "label": "06_ROLL TOP DE_ACC", "online": true, "children": [] },
+      { "id": 24, "label": "06_ROLL TOP DE_ENV3", "online": true, "children": [] },
+      { "id": 25, "label": "07_ROLL TOP NDE_VEL", "online": true, "children": [] },
+      { "id": 26, "label": "07_ROLL TOP NDE_ACC", "online": true, "children": [] },
+      { "id": 27, "label": "07_ROLL TOP NDE_ENV3", "online": true, "children": [] }
+    ]
+  }
+]

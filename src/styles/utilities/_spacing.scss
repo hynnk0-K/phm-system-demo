@@ -1,0 +1,67 @@
+$spacing-values: 0, 2, 4, 6, 8, 10, 12, 16, 20, 24, 32;
+
+@each $value in $spacing-values {
+  .u-gap-#{$value} {
+    gap: #{$value}px;
+  }
+
+  .u-p-#{$value} {
+    padding: #{$value}px;
+  }
+
+  .u-px-#{$value} {
+    padding-right: #{$value}px;
+    padding-left: #{$value}px;
+  }
+
+  .u-py-#{$value} {
+    padding-top: #{$value}px;
+    padding-bottom: #{$value}px;
+  }
+
+  .u-pt-#{$value} {
+    padding-top: #{$value}px;
+  }
+
+  .u-pr-#{$value} {
+    padding-right: #{$value}px;
+  }
+
+  .u-pb-#{$value} {
+    padding-bottom: #{$value}px;
+  }
+
+  .u-pl-#{$value} {
+    padding-left: #{$value}px;
+  }
+
+  .u-m-#{$value} {
+    margin: #{$value}px;
+  }
+
+  .u-mx-#{$value} {
+    margin-right: #{$value}px;
+    margin-left: #{$value}px;
+  }
+
+  .u-my-#{$value} {
+    margin-top: #{$value}px;
+    margin-bottom: #{$value}px;
+  }
+
+  .u-mt-#{$value} {
+    margin-top: #{$value}px;
+  }
+
+  .u-mr-#{$value} {
+    margin-right: #{$value}px;
+  }
+
+  .u-mb-#{$value} {
+    margin-bottom: #{$value}px;
+  }
+
+  .u-ml-#{$value} {
+    margin-left: #{$value}px;
+  }
+}

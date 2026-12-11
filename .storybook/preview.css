@@ -1,0 +1,10 @@
+html,
+body,
+#storybook-root {
+  height: auto !important;
+  min-height: 100%;
+}
+
+body {
+  overflow-y: auto !important;
+}

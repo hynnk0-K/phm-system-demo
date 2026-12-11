@@ -1,0 +1,13 @@
+dist
+node_modules
+.pnpm-store
+storybook-static
+package-lock.json
+src/apis/generated/schema.ts
+src/apis/schema/api-docs.json
+
+# 배포/CI 파일 (로컬 전용)
+.gitlab-ci.yml
+.dockerignore
+docker
+nginx

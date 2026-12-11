@@ -1,0 +1,6 @@
+@mixin export-shadow-tokens() {
+  :root {
+    --shadow-sm: 0 0 4px rgb(0 0 0 / 10%);
+    --shadow-md: 0 8px 24px rgb(17 17 17 / 8%);
+  }
+}

@@ -1,0 +1,20 @@
+<svg width="1200" height="520" viewBox="0 0 1200 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="520" rx="12" fill="#F8FBFF"/>
+  <path d="M72 40H1152V472H72V40Z" fill="#FFFFFF" stroke="#C7D7E8" stroke-width="2"/>
+  <path d="M72 128H1152" stroke="#D9E7F5" stroke-width="2"/>
+  <path d="M72 216H1152" stroke="#D9E7F5" stroke-width="2"/>
+  <path d="M72 304H1152" stroke="#D9E7F5" stroke-width="2"/>
+  <path d="M72 392H1152" stroke="#D9E7F5" stroke-width="2"/>
+  <path d="M216 40V472" stroke="#D9E7F5" stroke-width="2"/>
+  <path d="M360 40V472" stroke="#D9E7F5" stroke-width="2"/>
+  <path d="M504 40V472" stroke="#D9E7F5" stroke-width="2"/>
+  <path d="M648 40V472" stroke="#D9E7F5" stroke-width="2"/>
+  <path d="M792 40V472" stroke="#D9E7F5" stroke-width="2"/>
+  <path d="M936 40V472" stroke="#D9E7F5" stroke-width="2"/>
+  <path d="M1080 40V472" stroke="#D9E7F5" stroke-width="2"/>
+  <rect x="100" y="84" width="336" height="152" rx="8" fill="#EAF3FC" stroke="#B8CFE5"/>
+  <rect x="100" y="284" width="336" height="144" rx="8" fill="#EAF3FC" stroke="#B8CFE5"/>
+  <rect x="532" y="132" width="520" height="72" rx="8" fill="#ECF7F1" stroke="#BFE0CC"/>
+  <rect x="532" y="268" width="520" height="72" rx="8" fill="#ECF7F1" stroke="#BFE0CC"/>
+  <rect x="532" y="360" width="520" height="72" rx="8" fill="#ECF7F1" stroke="#BFE0CC"/>
+</svg>

@@ -1,0 +1,59 @@
+@use '../tokens' as *;
+
+:root {
+  --el-color-primary: var(--color-primary-500);
+  --el-color-primary-light-3: var(--color-primary-400);
+  --el-color-primary-light-5: var(--color-primary-300);
+  --el-color-primary-light-7: var(--color-primary-200);
+  --el-color-primary-light-9: var(--color-primary-100);
+  --el-color-primary-dark-2: var(--color-secondary-navy-800);
+
+  --el-color-success: var(--color-system-success-500);
+  --el-color-success-light-9: var(--color-system-success-100);
+
+  --el-color-warning: var(--color-system-warning-500);
+  --el-color-warning-light-9: var(--color-system-warning-100);
+
+  --el-color-danger: var(--color-system-red-500);
+  --el-color-danger-light-3: var(--color-system-red-400);
+  --el-color-danger-light-5: var(--color-system-red-300);
+  --el-color-danger-light-7: var(--color-system-red-200);
+  --el-color-danger-light-9: var(--color-system-red-100);
+
+  --el-color-error: var(--color-system-red-500);
+  --el-color-error-light-3: var(--color-system-red-400);
+  --el-color-error-light-5: var(--color-system-red-300);
+  --el-color-error-light-7: var(--color-system-red-200);
+  --el-color-error-light-9: var(--color-system-red-100);
+
+  --el-color-info: var(--color-system-info-500);
+  --el-color-info-light-9: var(--color-system-info-100);
+
+  --el-bg-color: var(--color-neutral-white);
+  --el-bg-color-page: var(--color-secondary-navy-200);
+  --el-bg-color-overlay: var(--color-neutral-white);
+
+  --el-text-color-primary: var(--color-primary-500);
+  --el-text-color-regular: var(--color-neutral-black);
+  --el-text-color-secondary: var(--color-neutral-gray-500);
+  --el-text-color-placeholder: var(--color-neutral-gray-400);
+  --el-text-color-disabled: var(--color-neutral-gray-400);
+
+  --el-border-color: var(--color-neutral-gray-300);
+  --el-border-color-light: var(--color-neutral-gray-250);
+  --el-border-color-lighter: var(--color-neutral-gray-200);
+  --el-border-color-extra-light: var(--color-neutral-gray-150);
+  --el-border-color-dark: var(--color-neutral-gray-400);
+  --el-border-color-darker: var(--color-neutral-gray-500);
+
+  --el-fill-color: var(--color-neutral-gray-120);
+  --el-fill-color-light: var(--color-neutral-gray-150);
+  --el-fill-color-lighter: var(--color-neutral-gray-200);
+  --el-fill-color-extra-light: var(--color-neutral-gray-100);
+  --el-fill-color-blank: var(--color-neutral-white);
+  --el-skeleton-color: var(--color-neutral-gray-150);
+  --el-skeleton-to-color: var(--color-neutral-gray-200);
+
+  --el-mask-color: rgb(17 17 17 / 55%);
+  --el-box-shadow-light: var(--shadow-md);
+}
